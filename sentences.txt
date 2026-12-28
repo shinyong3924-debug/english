@@ -2,57 +2,6 @@
 # 한 줄에 한 문장입니다. '#'으로 시작하는 줄은 무시됩니다.
 # 위에 있는 문장부터 먼저 나옵니다. 빨리 외우고 싶은 문장은 위쪽에 넣으세요.
 
-여행 | 창가 자리로 주세요. | I'd like a window seat, please. | 통로 자리는 aisle seat
-여행 | 이 가방은 기내에 들고 탈게요. | I'll carry this bag on. | 기내용 가방은 carry-on
-여행 | 부칠 짐이 하나 있어요. | I have one bag to check. | check a bag = 짐을 부치다
-여행 | 탑승은 몇 시에 시작해요? | What time does boarding start? |
-여행 | 3번 게이트가 어디예요? | Where is Gate 3? |
-여행 | 비행기가 지연됐어요. | My flight has been delayed. | 결항은 has been canceled
-여행 | 연결편을 놓쳤어요. | I missed my connecting flight. |
-여행 | 담요 하나 더 주시겠어요? | Could I get an extra blanket? | 베개는 pillow
-여행 | 좀 지나갈게요. | Excuse me, can I get through? | 통로나 사람 많은 곳에서
-여행 | 휴가차 왔어요. | I'm here on vacation. | 입국 심사에서. 출장은 on business
-여행 | 일주일 동안 있을 거예요. | I'm staying for a week. |
-여행 | 시내 호텔에 묵을 거예요. | I'm staying at a hotel downtown. |
-여행 | 제 짐이 안 나왔어요. | My luggage didn't come out. | 수하물 찾는 곳에서
-여행 | 어디서 환전할 수 있어요? | Where can I exchange money? |
-여행 | 시내까지 가는 가장 좋은 방법이 뭐예요? | What's the best way to get downtown? |
-여행 | 이 주소로 가 주세요. | Please take me to this address. | 택시에서 주소를 보여주며
-여행 | 표는 어디서 사요? | Where can I buy a ticket? |
-여행 | 왕복표 두 장 주세요. | Two round-trip tickets, please. | 편도는 one-way
-여행 | 이 자리 비었나요? | Is this seat taken? | 비었으면 No로 대답
-여행 | 여기서 갈아타야 하나요? | Do I need to transfer here? |
-여행 | 다음 정거장이 어디예요? | What's the next stop? |
-여행 | 체크인할게요. | I'd like to check in, please. |
-여행 | 김 씨로 예약했어요. | I have a reservation under Kim. | under 뒤에 예약자 이름
-여행 | 일찍 체크인할 수 있을까요? | Is early check-in possible? |
-여행 | 체크아웃이 몇 시예요? | What time is checkout? |
-여행 | 짐 좀 맡아 주실 수 있나요? | Can you hold my bags for me? | 체크인 전이나 체크아웃 후에
-여행 | 조식 포함인가요? | Is breakfast included? |
-여행 | 와이파이 비밀번호가 뭐예요? | What's the Wi-Fi password? |
-여행 | 방 키를 방에 두고 나왔어요. | I locked myself out of my room. | 문이 잠겨 못 들어갈 때
-여행 | 에어컨이 안 돼요. | The air conditioner isn't working. | 주어만 바꿔 다른 고장에도 사용
-여행 | 뜨거운 물이 안 나와요. | There's no hot water. |
-여행 | 방을 바꿀 수 있을까요? | Could I switch rooms? |
-여행 | 수건 좀 더 주시겠어요? | Could I get some more towels? |
-여행 | 하루 더 묵고 싶어요. | I'd like to stay one more night. |
-여행 | 택시 좀 불러 주시겠어요? | Could you call me a taxi? |
-여행 | 이 근처에 가 볼 만한 곳이 있나요? | Is there anything worth seeing around here? | worth -ing = ~할 가치가 있는
-여행 | 현지인들이 가는 식당을 알려 주세요. | Where do the locals eat? | 직역은 '현지인들은 어디서 먹나요?'
-여행 | 사진 좀 찍어 주시겠어요? | Could you take a picture of us? | 혼자면 of me
-여행 | 여기서 사진 찍어도 돼요? | Am I allowed to take pictures here? |
-여행 | 입장료가 얼마예요? | How much is admission? |
-여행 | 몇 시에 문 닫아요? | What time do you close? |
-여행 | 한국어 안내가 있나요? | Do you have a guide in Korean? | 안내 책자나 오디오 가이드를 물을 때
-여행 | 지도에서 보여 주시겠어요? | Could you show me on the map? |
-여행 | 화장실이 어디예요? | Where's the restroom? | 미국식. 영국에서는 toilet
-여행 | 줄 서신 건가요? | Are you in line? | 영국에서는 in the queue
-여행 | 여기는 처음이에요. | It's my first time here. |
-여행 | 여권을 잃어버렸어요. | I lost my passport. |
-여행 | 지갑을 도둑맞았어요. | My wallet was stolen. |
-여행 | 가장 가까운 약국이 어디예요? | Where's the nearest pharmacy? | 병원은 hospital
-여행 | 저 견과류 알레르기가 있어요. | I'm allergic to nuts. | to 뒤에 음식 이름을 바꿔 넣기
-
 인사·안부 | 요즘 어떻게 지내? | How have you been? | 오랜만에 만난 사람에게. 매일 보는 사이면 How's it going?
 인사·안부 | 그럭저럭 지내. | I can't complain. | 직역은 '불평할 게 없다', 즉 괜찮게 지낸다는 뜻
 인사·안부 | 진짜 오랜만이다! | It's been ages! | It's been a while보다 더 반가운 느낌
@@ -162,3 +111,54 @@
 일·대화 | 그게 영어로 뭐예요? | How do you say that in English? | What이 아니라 How
 일·대화 | 생각이 날 듯 말 듯 해. | It's on the tip of my tongue. | 단어가 혀끝에서 맴돌 때
 일·대화 | 조금씩 나아지고 있어. | I'm getting better little by little. |
+
+여행 | 창가 자리로 주세요. | I'd like a window seat, please. | 통로 자리는 aisle seat
+여행 | 이 가방은 기내에 들고 탈게요. | I'll carry this bag on. | 기내용 가방은 carry-on
+여행 | 부칠 짐이 하나 있어요. | I have one bag to check. | check a bag = 짐을 부치다
+여행 | 탑승은 몇 시에 시작해요? | What time does boarding start? |
+여행 | 3번 게이트가 어디예요? | Where is Gate 3? |
+여행 | 비행기가 지연됐어요. | My flight has been delayed. | 결항은 has been canceled
+여행 | 연결편을 놓쳤어요. | I missed my connecting flight. |
+여행 | 담요 하나 더 주시겠어요? | Could I get an extra blanket? | 베개는 pillow
+여행 | 좀 지나갈게요. | Excuse me, can I get through? | 통로나 사람 많은 곳에서
+여행 | 휴가차 왔어요. | I'm here on vacation. | 입국 심사에서. 출장은 on business
+여행 | 일주일 동안 있을 거예요. | I'm staying for a week. |
+여행 | 시내 호텔에 묵을 거예요. | I'm staying at a hotel downtown. |
+여행 | 제 짐이 안 나왔어요. | My luggage didn't come out. | 수하물 찾는 곳에서
+여행 | 어디서 환전할 수 있어요? | Where can I exchange money? |
+여행 | 시내까지 가는 가장 좋은 방법이 뭐예요? | What's the best way to get downtown? |
+여행 | 이 주소로 가 주세요. | Please take me to this address. | 택시에서 주소를 보여주며
+여행 | 표는 어디서 사요? | Where can I buy a ticket? |
+여행 | 왕복표 두 장 주세요. | Two round-trip tickets, please. | 편도는 one-way
+여행 | 이 자리 비었나요? | Is this seat taken? | 비었으면 No로 대답
+여행 | 여기서 갈아타야 하나요? | Do I need to transfer here? |
+여행 | 다음 정거장이 어디예요? | What's the next stop? |
+여행 | 체크인할게요. | I'd like to check in, please. |
+여행 | 김 씨로 예약했어요. | I have a reservation under Kim. | under 뒤에 예약자 이름
+여행 | 일찍 체크인할 수 있을까요? | Is early check-in possible? |
+여행 | 체크아웃이 몇 시예요? | What time is checkout? |
+여행 | 짐 좀 맡아 주실 수 있나요? | Can you hold my bags for me? | 체크인 전이나 체크아웃 후에
+여행 | 조식 포함인가요? | Is breakfast included? |
+여행 | 와이파이 비밀번호가 뭐예요? | What's the Wi-Fi password? |
+여행 | 방 키를 방에 두고 나왔어요. | I locked myself out of my room. | 문이 잠겨 못 들어갈 때
+여행 | 에어컨이 안 돼요. | The air conditioner isn't working. | 주어만 바꿔 다른 고장에도 사용
+여행 | 뜨거운 물이 안 나와요. | There's no hot water. |
+여행 | 방을 바꿀 수 있을까요? | Could I switch rooms? |
+여행 | 수건 좀 더 주시겠어요? | Could I get some more towels? |
+여행 | 하루 더 묵고 싶어요. | I'd like to stay one more night. |
+여행 | 택시 좀 불러 주시겠어요? | Could you call me a taxi? |
+여행 | 이 근처에 가 볼 만한 곳이 있나요? | Is there anything worth seeing around here? | worth -ing = ~할 가치가 있는
+여행 | 현지인들이 가는 식당을 알려 주세요. | Where do the locals eat? | 직역은 '현지인들은 어디서 먹나요?'
+여행 | 사진 좀 찍어 주시겠어요? | Could you take a picture of us? | 혼자면 of me
+여행 | 여기서 사진 찍어도 돼요? | Am I allowed to take pictures here? |
+여행 | 입장료가 얼마예요? | How much is admission? |
+여행 | 몇 시에 문 닫아요? | What time do you close? |
+여행 | 한국어 안내가 있나요? | Do you have a guide in Korean? | 안내 책자나 오디오 가이드를 물을 때
+여행 | 지도에서 보여 주시겠어요? | Could you show me on the map? |
+여행 | 화장실이 어디예요? | Where's the restroom? | 미국식. 영국에서는 toilet
+여행 | 줄 서신 건가요? | Are you in line? | 영국에서는 in the queue
+여행 | 여기는 처음이에요. | It's my first time here. |
+여행 | 여권을 잃어버렸어요. | I lost my passport. |
+여행 | 지갑을 도둑맞았어요. | My wallet was stolen. |
+여행 | 가장 가까운 약국이 어디예요? | Where's the nearest pharmacy? | 병원은 hospital
+여행 | 저 견과류 알레르기가 있어요. | I'm allergic to nuts. | to 뒤에 음식 이름을 바꿔 넣기
