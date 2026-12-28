@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f3f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121a26" media="(prefers-color-scheme: dark)">
+<title>한 문장</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section id="study">
+    <header><h1>오늘의 문장</h1><p id="left"></p></header>
+    <div id="card">
+      <div id="front" role="button" tabindex="0">
+        <p id="cat"></p>
+        <p id="ko"></p>
+        <div id="answer" hidden><p><mark id="en" lang="en"></mark></p><p id="tip"></p></div>
+        <p id="hint">영어로 말해 본 뒤 눌러서 확인하세요</p>
+      </div>
+      <div id="sound" class="row" hidden><button id="play">듣기</button><button id="slow">느리게 듣기</button></div>
+    </div>
+    <div id="grade" class="row big"><button id="reveal" class="main">정답 보기</button><button id="again" hidden>다시</button><button id="know" class="main" hidden>외웠음</button></div>
+    <div id="done" hidden><h2 id="doneTitle"></h2><p id="doneText"></p><button id="more" class="main">새 문장 더 하기</button></div>
+  </section>
+
+  <section id="list" hidden>
+    <header><h1>전체 문장</h1><p id="count"></p></header>
+    <div class="row"><input id="q" type="search" placeholder="한국어나 영어로 검색" aria-label="검색"><select id="filter" aria-label="분류"></select></div>
+    <ul id="items"></ul>
+  </section>
+
+  <section id="add" hidden>
+    <header><h1>문장 추가</h1></header>
+    <form id="one">
+      <label>한국어<input id="aKo" required autocomplete="off"></label>
+      <label>영어<input id="aEn" lang="en" required autocomplete="off"></label>
+      <label>메모 (선택)<input id="aTip" autocomplete="off"></label>
+      <button class="main">추가</button>
+    </form>
+    <form id="bulk">
+      <label>여러 문장 한꺼번에 붙여넣기<textarea id="aBulk" rows="6" required placeholder="한국어 | English&#10;분류 | 한국어 | English | 메모"></textarea></label>
+      <button>모두 추가</button>
+    </form>
+  </section>
+
+  <section id="stats" hidden>
+    <header><h1>학습 기록</h1></header>
+    <dl><div><dt>연속 학습</dt><dd id="streak"></dd></div><div><dt>외운 문장</dt><dd id="known"></dd></div><div><dt>오늘 학습</dt><dd id="today"></dd></div></dl>
+    <h2>설정</h2>
+    <label class="set">하루 새 문장<select id="perDay"><option>1</option><option>3</option><option>5</option><option>10</option><option>20</option></select></label>
+    <label class="set">정답을 볼 때 자동으로 읽기<input id="auto" type="checkbox"></label>
+    <h2>문장 업데이트</h2>
+    <p>인터넷에 연결되어 있으면 앱을 열 때 자동으로 받습니다.</p>
+    <button id="refresh">지금 새 문장 받기</button>
+    <h2>백업</h2>
+    <p>학습 기록과 직접 추가한 문장은 이 폰에만 저장됩니다. 폰을 바꾸기 전에 백업하세요.</p>
+    <div class="row"><button id="export">백업 저장</button><button id="import">백업 불러오기</button></div>
+    <input id="file" type="file" accept=".json,application/json" hidden>
+  </section>
+</main>
+<nav><button data-tab="study" aria-current="page">학습</button><button data-tab="list">문장</button><button data-tab="add">추가</button><button data-tab="stats">기록</button></nav>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
